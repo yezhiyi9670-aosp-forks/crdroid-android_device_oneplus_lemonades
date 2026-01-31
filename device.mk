@@ -40,6 +40,11 @@ PRODUCT_PACKAGES += \
     OPlusSettingsResTarget \
     OPlusSystemUIResTarget
 
+# Globally accessible NTP and captive server overlay (from AviumUI)
+PRODUCT_PACKAGES += \
+    AviumNTPServerOverlayTarget \
+    AviumCaptiveServerOverlayTarget
+
 # UDFPS
 TARGET_HAS_UDFPS := true
 
