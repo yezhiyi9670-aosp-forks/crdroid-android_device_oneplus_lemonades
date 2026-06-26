@@ -14,7 +14,7 @@ namespace_imports = [
 ]
 
 module = ExtractUtilsModule(
-    'kebab',
+    'lemonades',
     'oneplus',
     namespace_imports=namespace_imports,
     check_elf=True,

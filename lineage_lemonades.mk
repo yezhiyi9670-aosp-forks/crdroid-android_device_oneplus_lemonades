@@ -8,24 +8,24 @@
 $(call inherit-product, $(SRC_TARGET_DIR)/product/core_64_bit.mk)
 $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 
-# Inherit from kebab device
-$(call inherit-product, device/oneplus/kebab/device.mk)
+# Inherit from lemonades device
+$(call inherit-product, device/oneplus/lemonades/device.mk)
 
 # Inherit some common Lineage stuff.
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
-PRODUCT_NAME := lineage_kebab
-PRODUCT_DEVICE := kebab
+PRODUCT_NAME := lineage_lemonades
+PRODUCT_DEVICE := lemonades
 PRODUCT_MANUFACTURER := OnePlus
 PRODUCT_BRAND := OnePlus
-PRODUCT_MODEL := KB2005
+PRODUCT_MODEL := LE2101
 
 PRODUCT_GMS_CLIENTID_BASE := android-oneplus
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
-        BuildDesc="OnePlus8T-user 14 UKQ1.230924.001 R.196abd8-2-3 release-keys" \
-    BuildFingerprint=OnePlus/OnePlus8T/OnePlus8T:14/UKQ1.230924.001/R.196abd8-2-3:user/release-keys \
-    DeviceName=OnePlus8T \
-    DeviceProduct=OnePlus8T \
-    SystemDevice=OnePlus8T \
-    SystemName=OnePlus8T
+    BuildDesc="OnePlus9R_IND-user 14 UKQ1.230924.001 R.1f0e589-1-3ea7e release-keys" \
+    BuildFingerprint=OnePlus/OnePlus9R_IND/OnePlus9R:14/UKQ1.230924.001/R.1f0e589-1-3ea7e:user/release-keys \
+    DeviceName=OnePlus9R \
+    DeviceProduct=OnePlus9R \
+    SystemDevice=OnePlus9R \
+    SystemName=OnePlus9R
